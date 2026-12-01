@@ -1,0 +1,38 @@
+:root {
+  --midnight: #07111f;
+  --deep: #0b1d33;
+  --ocean: #123b5d;
+  --cyan: #35e0f2;
+  --teal: #42f5c5;
+  --gold: #ffc66d;
+  --white: #f4f8fc;
+  --muted: #91a8be;
+  --coral: #ff657a;
+
+  --glass: rgba(11, 29, 51, 0.55);
+  --glass-strong: rgba(7, 17, 31, 0.78);
+  --line: rgba(53, 224, 242, 0.18);
+  --line-strong: rgba(53, 224, 242, 0.42);
+  --line-gold: rgba(255, 198, 109, 0.5);
+  --inner: inset 0 1px 0 rgba(244, 248, 252, 0.06), inset 0 0 24px rgba(53, 224, 242, 0.04);
+  --glow-cyan: 0 0 24px rgba(53, 224, 242, 0.35);
+  --glow-gold: 0 0 24px rgba(255, 198, 109, 0.3);
+
+  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Type scale (1.25 ratio) */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.563rem;
+  --fs-2xl: 1.953rem;
+  --fs-3xl: 2.441rem;
+
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --nav-h: 68px;
+}
